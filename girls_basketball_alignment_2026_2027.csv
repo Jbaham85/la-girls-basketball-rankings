@@ -1,0 +1,318 @@
+School,Division,Type
+Airline,I,Non-Select
+Barbe,I,Non-Select
+Benton,I,Non-Select
+Central - B.R.,I,Non-Select
+Central Lafourche,I,Non-Select
+Chalmette,I,Non-Select
+Covington,I,Non-Select
+Denham Springs,I,Non-Select
+Destrehan,I,Non-Select
+Dutchtown,I,Non-Select
+East Ascension,I,Non-Select
+East St. John,I,Non-Select
+Fontainebleau,I,Non-Select
+H.L. Bourgeois,I,Non-Select
+Hahnville,I,Non-Select
+Haughton,I,Non-Select
+Live Oak,I,Non-Select
+Mandeville,I,Non-Select
+Natchitoches Central,I,Non-Select
+New Iberia,I,Non-Select
+Northshore,I,Non-Select
+Ouachita Parish,I,Non-Select
+Parkway,I,Non-Select
+Ponchatoula,I,Non-Select
+Prairieville,I,Non-Select
+Ruston,I,Non-Select
+Sam Houston,I,Non-Select
+Slidell,I,Non-Select
+Southside,I,Non-Select
+St. Amant,I,Non-Select
+Sulphur,I,Non-Select
+Terrebonne,I,Non-Select
+Thibodaux,I,Non-Select
+Walker,I,Non-Select
+West Monroe,I,Non-Select
+Zachary,I,Non-Select
+A.J. Ellender,II,Non-Select
+Albany,II,Non-Select
+Assumption,II,Non-Select
+Beau Chene,II,Non-Select
+Belle Chasse,II,Non-Select
+Bossier,II,Non-Select
+Breaux Bridge,II,Non-Select
+Broadmoor,II,Non-Select
+Brusly,II,Non-Select
+Carroll,II,Non-Select
+Cecilia,II,Non-Select
+DeRidder,II,Non-Select
+Erath,II,Non-Select
+Eunice,II,Non-Select
+Franklin Parish,II,Non-Select
+Franklinton,II,Non-Select
+Iota,II,Non-Select
+Iowa,II,Non-Select
+LaGrange,II,Non-Select
+Lakeshore,II,Non-Select
+Leesville,II,Non-Select
+Livonia,II,Non-Select
+Loranger,II,Non-Select
+Lutcher,II,Non-Select
+Minden,II,Non-Select
+Morgan City,II,Non-Select
+Neville,II,Non-Select
+North DeSoto,II,Non-Select
+North Vermilion,II,Non-Select
+Northwest,II,Non-Select
+Northwood - Shrev.,II,Non-Select
+Opelousas,II,Non-Select
+Pearl River,II,Non-Select
+Plaquemine,II,Non-Select
+Rayne,II,Non-Select
+Salmen,II,Non-Select
+South Lafourche,II,Non-Select
+South Terrebonne,II,Non-Select
+Sterlington,II,Non-Select
+West Feliciana,II,Non-Select
+West Ouachita,II,Non-Select
+Westgate,II,Non-Select
+Woodlawn - Shrev.,II,Non-Select
+Wossman,II,Non-Select
+Abbeville,III,Non-Select
+Avoyelles,III,Non-Select
+Bastrop,III,Non-Select
+Berwick,III,Non-Select
+Bogalusa,III,Non-Select
+Caldwell Parish,III,Non-Select
+Church Point,III,Non-Select
+Crowley,III,Non-Select
+Donaldsonville,III,Non-Select
+Doyle,III,Non-Select
+French Settlement,III,Non-Select
+Grant,III,Non-Select
+Green Oaks,III,Non-Select
+Jena,III,Non-Select
+Jennings,III,Non-Select
+Jewel Sumner,III,Non-Select
+Kaplan,III,Non-Select
+Kinder,III,Non-Select
+Lakeside,III,Non-Select
+Mamou,III,Non-Select
+Mansfield,III,Non-Select
+Many,III,Non-Select
+Marksville,III,Non-Select
+North Webster,III,Non-Select
+Oakdale,III,Non-Select
+Patterson,III,Non-Select
+Pine,III,Non-Select
+Pine Prairie,III,Non-Select
+Port Allen,III,Non-Select
+Port Barre,III,Non-Select
+Rayville,III,Non-Select
+Red River,III,Non-Select
+Richwood,III,Non-Select
+Rosepine,III,Non-Select
+South Beauregard,III,Non-Select
+Springfield,III,Non-Select
+St. Helena College & Career Acad.,III,Non-Select
+St. James,III,Non-Select
+St. Martinville,III,Non-Select
+Union Parish,III,Non-Select
+Vidalia,III,Non-Select
+Ville Platte,III,Non-Select
+Westlake,III,Non-Select
+Winnfield,III,Non-Select
+Anacoco,IV,Non-Select
+Arcadia,IV,Non-Select
+Basile,IV,Non-Select
+Bell City,IV,Non-Select
+Centerville,IV,Non-Select
+Delcambre,IV,Non-Select
+Delhi,IV,Non-Select
+DeQuincy,IV,Non-Select
+East Beauregard,IV,Non-Select
+East Feliciana,IV,Non-Select
+East Iberville,IV,Non-Select
+Elton,IV,Non-Select
+Ferriday,IV,Non-Select
+Franklin,IV,Non-Select
+General Trass,IV,Non-Select
+Grand Lake,IV,Non-Select
+Gueydan,IV,Non-Select
+Haynesville,IV,Non-Select
+Homer,IV,Non-Select
+Jeanerette,IV,Non-Select
+Jonesboro-Hodge,IV,Non-Select
+Lake Arthur,IV,Non-Select
+Lakeview,IV,Non-Select
+LaSalle,IV,Non-Select
+Logansport,IV,Non-Select
+Madison,IV,Non-Select
+Mangham,IV,Non-Select
+Merryville,IV,Non-Select
+Midland,IV,Non-Select
+Montgomery,IV,Non-Select
+North Central,IV,Non-Select
+North Iberville,IV,Non-Select
+Northeast,IV,Non-Select
+Oak Grove,IV,Non-Select
+Oberlin,IV,Non-Select
+Pickering,IV,Non-Select
+Plain Dealing,IV,Non-Select
+Ringgold,IV,Non-Select
+South Plaquemines,IV,Non-Select
+Varnado,IV,Non-Select
+Vinton,IV,Non-Select
+Welsh,IV,Non-Select
+West St. John,IV,Non-Select
+West St. Mary,IV,Non-Select
+White Castle,IV,Non-Select
+Acadiana,I,Select
+Alexandria,I,Select
+Archbishop Chapelle,I,Select
+Ben Franklin,I,Select
+Bonnabel,I,Select
+C.E. Byrd,I,Select
+Captain Shreve,I,Select
+Dominican,I,Select
+East Jefferson,I,Select
+Edna Karr,I,Select
+Evangel Christian,I,Select
+Hammond,I,Select
+Huntington,I,Select
+John Curtis Christian,I,Select
+John Ehret,I,Select
+L. W. Higgins,I,Select
+Lafayette,I,Select
+Liberty,I,Select
+Mt. Carmel,I,Select
+Peabody,I,Select
+Pineville,I,Select
+Riverdale,I,Select
+St. Joseph's Academy,I,Select
+St. Thomas More,I,Select
+Warren Easton,I,Select
+West Jefferson,I,Select
+Woodlawn - B.R.,I,Select
+Abramson,II,Select
+Academy of Our Lady,II,Select
+Acadiana Renaissance Charter,II,Select
+Archbishop Hannan,II,Select
+Belaire,II,Select
+Booker T. Washington - N.O.,II,Select
+Booker T. Washington - Shr.,II,Select
+Carencro,II,Select
+Collegiate Baton Rouge,II,Select
+David Thibodaux,II,Select
+E.D. White,II,Select
+Eleanor McMain,II,Select
+GEO Next Generation,II,Select
+George Washington Carver,II,Select
+Haynes Academy,II,Select
+John F. Kennedy,II,Select
+Kenner Discovery Health Science,II,Select
+Lafayette Renaissance Charter Academy,II,Select
+Lake Charles College Prep,II,Select
+Lord Beaconsfield Landry,II,Select
+Madison Prep,II,Select
+McDonogh #35,II,Select
+McKinley,II,Select
+N.O. Charter Science and Math,II,Select
+New Orleans Military & Maritime,II,Select
+Northside,II,Select
+Patrick Taylor - Science/Tech.,II,Select
+Sarah T. Reed,II,Select
+Scotlandville,II,Select
+Southwood,II,Select
+St. Michael the Archangel,II,Select
+St. Scholastica,II,Select
+Tara,II,Select
+Teurlings Catholic,II,Select
+The Willow School,II,Select
+Tioga,II,Select
+Vandebilt Catholic,II,Select
+Washington-Marion,II,Select
+Young Audiences Charter,II,Select
+Acad. of Sacred Heart - N.O.,III,Select
+Amite,III,Select
+Baker,III,Select
+Beekman Charter,III,Select
+Buckeye,III,Select
+Bunkie,III,Select
+Cabrini,III,Select
+Calvary Baptist,III,Select
+Catholic - N.I.,III,Select
+D'Arbonne Woods Charter,III,Select
+De La Salle,III,Select
+Dunham,III,Select
+Episcopal,III,Select
+Fisher,III,Select
+Glen Oaks,III,Select
+Helix Mentorship Academy,III,Select
+Holy Savior Menard,III,Select
+Houma Christian,III,Select
+Independence,III,Select
+Isidore Newman,III,Select
+Istrouma,III,Select
+Jefferson Rise Charter,III,Select
+Lafayette Christian,III,Select
+Loyola Prep,III,Select
+Magnolia School of Excellence,III,Select
+Metairie Park Country Day,III,Select
+Morris Jeff,III,Select
+North Caddo,III,Select
+Northlake Christian,III,Select
+Parkview Baptist,III,Select
+Pope John Paul II,III,Select
+Slaughter Community Charter,III,Select
+Sophie B. Wright,III,Select
+St. Charles,III,Select
+St. Louis Catholic,III,Select
+St. Mary's Academy,III,Select
+St. Thomas Aquinas,III,Select
+Thomas Jefferson,III,Select
+University Lab,III,Select
+Ursuline Academy,III,Select
+Walter L. Cohen,III,Select
+Acadiana Christian,IV,Select
+Ascension Catholic,IV,Select
+Ascension Christian,IV,Select
+Ascension Episcopal,IV,Select
+Avoyelles Public Charter,IV,Select
+Block,IV,Select
+Bolton Academy,IV,Select
+Capitol,IV,Select
+Catholic - P.C.,IV,Select
+Cedar Creek,IV,Select
+Central Catholic,IV,Select
+Central Private,IV,Select
+Covenant Christian,IV,Select
+Delhi Charter,IV,Select
+Delta Charter,IV,Select
+Ecole Classique,IV,Select
+False River,IV,Select
+Glenbrook,IV,Select
+Glenmora,IV,Select
+Hanson Memorial,IV,Select
+Highland Baptist,IV,Select
+JS Clark Leadership Academy,IV,Select
+Kentwood,IV,Select
+Lincoln Preparatory School,IV,Select
+Louise McGehee,IV,Select
+Northwood - Lena,IV,Select
+Opelousas Catholic,IV,Select
+Ouachita Christian,IV,Select
+Rapides,IV,Select
+Riverside Academy,IV,Select
+Sacred Heart,IV,Select
+Southern Lab,IV,Select
+St. Edmund,IV,Select
+St. Frederick,IV,Select
+St. John,IV,Select
+St. Katharine Drexel,IV,Select
+St. Martin's Episcopal,IV,Select
+St. Mary's,IV,Select
+Vermilion Catholic,IV,Select
+Westminster Christian,IV,Select
+Westminster Christian - Lafayette,IV,Select
