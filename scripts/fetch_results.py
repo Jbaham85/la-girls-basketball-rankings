@@ -100,6 +100,51 @@ def extract_games(html):
 
 def save_games(games):
 
+    existing_games = []
+
+    try:
+
+        with open(
+            OUTPUT_FILE,
+            "r",
+            encoding="utf-8"
+        ) as f:
+
+            reader = csv.DictReader(f)
+
+            for row in reader:
+                existing_games.append(row)
+
+    except FileNotFoundError:
+        pass
+
+    game_keys = set()
+    combined_games = []
+
+    for game in existing_games:
+
+        key = (
+            game["date"],
+            game["team"],
+            game["opponent"]
+        )
+
+        game_keys.add(key)
+        combined_games.append(game)
+
+    for game in games:
+
+        key = (
+            game["date"],
+            game["team"],
+            game["opponent"]
+        )
+
+        if key not in game_keys:
+
+            game_keys.add(key)
+            combined_games.append(game)
+
     with open(
         OUTPUT_FILE,
         "w",
@@ -119,9 +164,11 @@ def save_games(games):
         )
 
         writer.writeheader()
+        writer.writerows(combined_games)
 
-        writer.writerows(games)
-
+    print(
+        f"Saved {len(combined_games)} total games to {OUTPUT_FILE}"
+    )
 
 def main():
 
