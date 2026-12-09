@@ -37,7 +37,8 @@ jobs:
           git config --global user.email "github-actions@github.com"
 
           git add data/games.csv
+git add data/rankings.csv
 
-          git diff --staged --quiet || git commit -m "Update games data"
+git diff --staged --quiet || git commit -m "Update games and rankings"
 
           git push
