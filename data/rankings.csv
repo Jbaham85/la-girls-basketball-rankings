@@ -43,44 +43,50 @@ rank,team,games_played,power_points,rating
 42,Marksville,1,30.0,30.0
 43,St. Charles,1,30.0,30.0
 44,Ville Platte,1,30.0,30.0
-45,Acadiana,1,25.0,25.0
-46,Airline,1,25.0,25.0
-47,Dutchtown,1,25.0,25.0
-48,Haughton,1,25.0,25.0
-49,Huntington,1,25.0,25.0
-50,Mandeville,1,25.0,25.0
-51,Peabody,1,25.0,25.0
-52,Ponchatoula,1,25.0,25.0
-53,St. Amant,1,25.0,25.0
-54,West Monroe,1,25.0,25.0
-55,Zachary,1,25.0,25.0
-56,David Thibodaux,1,25.0,25.0
-57,John F. Kennedy,1,25.0,25.0
-58,Plaquemine,1,25.0,25.0
-59,South Terrebonne,1,25.0,25.0
-60,The Willow School,1,25.0,25.0
-61,West Ouachita,1,25.0,25.0
-62,Booker T. Washington - N.O.,1,25.0,25.0
-63,Iota,1,25.0,25.0
-64,Morris Jeff,1,25.0,25.0
-65,Patterson,1,25.0,25.0
-66,Sarah T. Reed,1,25.0,25.0
-67,South Beauregard,1,25.0,25.0
-68,Dunham,1,25.0,25.0
-69,East Beauregard,1,25.0,25.0
-70,Ascension Christian,1,25.0,25.0
-71,Vermilion Catholic,1,25.0,25.0
-72,Ruston,1,25.0,25.0
-73,Loyola Prep,1,25.0,25.0
-74,Denham Springs,1,25.0,25.0
-75,Hahnville,1,25.0,25.0
-76,Liberty,1,25.0,25.0
-77,Beau Chene,1,25.0,25.0
-78,Breaux Bridge,1,25.0,25.0
-79,Franklin Parish,1,25.0,25.0
-80,McKinley,1,25.0,25.0
-81,Buckeye,1,25.0,25.0
-82,Jennings,1,25.0,25.0
-83,Westlake,1,25.0,25.0
-84,Mansfield,1,25.0,25.0
-85,Port Barre,1,25.0,25.0
+45,Sulphur,1,30.0,30.0
+46,Donaldsonville,1,30.0,30.0
+47,Acadiana,1,25.0,25.0
+48,Airline,1,25.0,25.0
+49,Dutchtown,1,25.0,25.0
+50,Haughton,1,25.0,25.0
+51,Huntington,1,25.0,25.0
+52,Mandeville,1,25.0,25.0
+53,Peabody,1,25.0,25.0
+54,Ponchatoula,1,25.0,25.0
+55,St. Amant,1,25.0,25.0
+56,West Monroe,1,25.0,25.0
+57,Zachary,1,25.0,25.0
+58,David Thibodaux,1,25.0,25.0
+59,John F. Kennedy,1,25.0,25.0
+60,Plaquemine,1,25.0,25.0
+61,South Terrebonne,1,25.0,25.0
+62,The Willow School,1,25.0,25.0
+63,West Ouachita,1,25.0,25.0
+64,Booker T. Washington - N.O.,1,25.0,25.0
+65,Iota,1,25.0,25.0
+66,Morris Jeff,1,25.0,25.0
+67,Patterson,1,25.0,25.0
+68,Sarah T. Reed,1,25.0,25.0
+69,South Beauregard,1,25.0,25.0
+70,Dunham,1,25.0,25.0
+71,East Beauregard,1,25.0,25.0
+72,Ascension Christian,1,25.0,25.0
+73,Vermilion Catholic,1,25.0,25.0
+74,Ruston,1,25.0,25.0
+75,Loyola Prep,1,25.0,25.0
+76,Denham Springs,1,25.0,25.0
+77,Hahnville,1,25.0,25.0
+78,Liberty,1,25.0,25.0
+79,Beau Chene,1,25.0,25.0
+80,Breaux Bridge,1,25.0,25.0
+81,Franklin Parish,1,25.0,25.0
+82,McKinley,1,25.0,25.0
+83,Buckeye,1,25.0,25.0
+84,Jennings,1,25.0,25.0
+85,Westlake,1,25.0,25.0
+86,Mansfield,1,25.0,25.0
+87,Port Barre,1,25.0,25.0
+88,Central Lafourche,1,25.0,25.0
+89,Madison Prep,1,25.0,25.0
+90,Ferriday,1,25.0,25.0
+91,Madison,1,25.0,25.0
