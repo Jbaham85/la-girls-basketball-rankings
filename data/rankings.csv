@@ -1,242 +1,245 @@
 rank,team,games_played,power_points,rating
 1,Doyle,1,49.0,49.0
-2,Pickering,1,45.0,45.0
-3,Ouachita Christian,1,45.0,45.0
-4,Salmen,1,45.0,45.0
+2,Salmen,1,46.43,46.43
+3,Pickering,1,45.0,45.0
+4,Ouachita Christian,1,45.0,45.0
 5,Arcadia,1,45.0,45.0
 6,Vermilion Catholic,1,45.0,45.0
 7,Anacoco,1,44.14,44.14
-8,Westlake,2,87.14,43.57
-9,University Lab,1,43.0,43.0
-10,Westgate,1,43.0,43.0
-11,Haughton,3,129.0,43.0
-12,Bell City,1,43.0,43.0
-13,Kinder,3,127.14,42.38
-14,Lake Arthur,1,42.0,42.0
-15,Ruston,2,83.75,41.88
-16,Madison Prep,5,200.43,40.09
-17,Oakdale,1,40.0,40.0
-18,Iota,2,80.0,40.0
-19,South Beauregard,1,40.0,40.0
-20,Liberty,7,279.31,39.9
-21,Denham Springs,4,158.29,39.57
-22,Acadiana,7,276.79,39.54
-23,Zachary,5,197.68,39.54
-24,Huntington,5,196.67,39.33
-25,Jena,5,193.64,38.73
-26,St. Thomas More,8,307.82,38.48
-27,Sterlington,3,115.0,38.33
-28,Isidore Newman,1,37.86,37.86
-29,Iowa,3,111.25,37.08
-30,East Jefferson,5,185.25,37.05
-31,Jennings,2,74.0,37.0
-32,Booker T. Washington - Shr.,2,74.0,37.0
-33,Edna Karr,3,108.69,36.23
-34,Ville Platte,4,144.29,36.07
-35,Franklin Parish,4,144.0,36.0
-36,Alexandria,6,214.19,35.7
-37,Archbishop Hannan,6,213.29,35.55
-38,Ponchatoula,6,212.86,35.48
-39,Slidell,5,177.2,35.44
-40,Benton,5,177.0,35.4
-41,North Vermilion,4,140.71,35.18
-42,George Washington Carver,2,70.0,35.0
-43,Richwood,1,35.0,35.0
-44,Dunham,1,35.0,35.0
-45,East Beauregard,1,35.0,35.0
-46,Leesville,2,68.75,34.38
-47,LaGrange,3,103.04,34.35
-48,Acadiana Renaissance Charter,5,171.57,34.31
-49,Elton,3,102.5,34.17
-50,Brusly,4,136.33,34.08
-51,South Terrebonne,4,136.29,34.07
-52,Thibodaux,4,135.86,33.96
-53,St. Joseph's Academy,3,101.67,33.89
-54,D'Arbonne Woods Charter,1,33.57,33.57
-55,John Ehret,6,201.29,33.55
+8,Haughton,4,173.0,43.25
+9,Westlake,2,86.43,43.21
+10,University Lab,1,43.0,43.0
+11,Kinder,3,127.14,42.38
+12,Lake Arthur,1,42.0,42.0
+13,Ruston,3,125.89,41.96
+14,Westgate,1,40.0,40.0
+15,Oakdale,1,40.0,40.0
+16,Bell City,1,40.0,40.0
+17,South Beauregard,1,40.0,40.0
+18,Zachary,5,199.11,39.82
+19,Madison Prep,5,198.29,39.66
+20,Huntington,5,198.1,39.62
+21,Acadiana,7,276.61,39.52
+22,Denham Springs,5,197.29,39.46
+23,Liberty,7,275.88,39.41
+24,Jena,5,196.96,39.39
+25,St. Thomas More,8,309.11,38.64
+26,Sterlington,3,115.0,38.33
+27,Isidore Newman,1,37.86,37.86
+28,Iota,3,112.5,37.5
+29,East Jefferson,5,185.25,37.05
+30,Jennings,2,74.0,37.0
+31,Booker T. Washington - Shr.,2,74.0,37.0
+32,Edna Karr,3,108.69,36.23
+33,Iowa,3,108.39,36.13
+34,Franklin Parish,4,144.0,36.0
+35,Ville Platte,4,143.04,35.76
+36,Ponchatoula,6,214.46,35.74
+37,Alexandria,6,214.19,35.7
+38,Slidell,5,177.2,35.44
+39,Benton,5,176.29,35.26
+40,Archbishop Hannan,6,211.14,35.19
+41,Richwood,1,35.0,35.0
+42,Dunham,1,35.0,35.0
+43,Leesville,2,69.46,34.73
+44,St. Joseph's Academy,4,138.67,34.67
+45,LaGrange,3,103.04,34.35
+46,Thibodaux,4,136.86,34.21
+47,Brusly,4,136.33,34.08
+48,South Terrebonne,4,136.29,34.07
+49,John Ehret,6,203.79,33.96
+50,Elton,3,101.0,33.67
+51,Booker T. Washington - N.O.,4,134.46,33.62
+52,D'Arbonne Woods Charter,1,33.57,33.57
+53,George Washington Carver,2,67.0,33.5
+54,Acadiana Renaissance Charter,6,200.86,33.48
+55,North Vermilion,5,166.96,33.39
 56,East Ascension,6,199.75,33.29
-57,Booker T. Washington - N.O.,4,133.04,33.26
-58,West Monroe,7,232.5,33.21
-59,Lake Charles College Prep,4,131.43,32.86
-60,McKinley,3,98.57,32.86
-61,Istrouma,2,65.0,32.5
-62,Morris Jeff,2,65.0,32.5
-63,Mangham,2,65.0,32.5
-64,St. Martinville,1,32.5,32.5
-65,Mansfield,2,65.0,32.5
-66,St. Michael the Archangel,4,129.0,32.25
-67,Neville,4,127.5,31.88
-68,Marksville,4,127.43,31.86
+57,West Ouachita,5,163.75,32.75
+58,West Monroe,7,228.0,32.57
+59,Pearl River,5,162.86,32.57
+60,Morris Jeff,2,65.0,32.5
+61,Mangham,2,65.0,32.5
+62,St. Martinville,1,32.5,32.5
+63,Mansfield,2,65.0,32.5
+64,East Beauregard,1,32.5,32.5
+65,St. Michael the Archangel,4,129.71,32.43
+66,Lake Charles College Prep,4,128.75,32.19
+67,McKinley,3,96.43,32.14
+68,Berwick,3,95.36,31.79
 69,Hahnville,4,126.79,31.7
-70,Pearl River,5,158.43,31.69
-71,Beau Chene,6,188.71,31.45
-72,St. James,3,94.0,31.33
+70,St. James,3,94.71,31.57
+71,St. Scholastica,3,94.0,31.33
+72,Beau Chene,6,187.75,31.29
 73,North DeSoto,4,125.0,31.25
-74,Tioga,4,124.05,31.01
-75,Belle Chasse,6,186.0,31.0
-76,Lutcher,1,31.0,31.0
-77,Acad. of Sacred Heart - N.O.,2,62.0,31.0
-78,Cedar Creek,1,31.0,31.0
-79,Pine Prairie,5,153.57,30.71
-80,Vidalia,2,61.43,30.71
-81,David Thibodaux,4,122.5,30.62
-82,Cecilia,4,122.5,30.62
-83,Northwood - Shrev.,2,61.25,30.62
-84,Ouachita Parish,5,153.0,30.6
-85,E.D. White,3,91.14,30.38
-86,St. Scholastica,3,91.0,30.33
-87,Airline,5,151.25,30.25
-88,Walker,2,60.24,30.12
-89,Southwood,2,60.0,30.0
-90,West Ouachita,4,120.0,30.0
-91,Parkview Baptist,1,30.0,30.0
-92,Washington-Marion,1,30.0,30.0
-93,Minden,2,60.0,30.0
-94,St. Thomas Aquinas,1,30.0,30.0
-95,Glenmora,2,60.0,30.0
+74,Marksville,4,124.57,31.14
+75,Broadmoor,7,217.43,31.06
+76,Tioga,4,124.05,31.01
+77,Belle Chasse,6,186.0,31.0
+78,Lutcher,1,31.0,31.0
+79,Acad. of Sacred Heart - N.O.,2,62.0,31.0
+80,Cedar Creek,1,31.0,31.0
+81,Louise McGehee,1,31.0,31.0
+82,Neville,4,123.0,30.75
+83,Pine Prairie,5,153.57,30.71
+84,Cecilia,4,122.5,30.62
+85,Northwood - Shrev.,2,61.25,30.62
+86,Ouachita Parish,5,153.0,30.6
+87,Airline,5,152.62,30.52
+88,David Thibodaux,4,121.0,30.25
+89,Northlake Christian,2,60.29,30.14
+90,Walker,2,60.24,30.12
+91,Southwood,2,60.0,30.0
+92,Parkview Baptist,1,30.0,30.0
+93,Washington-Marion,1,30.0,30.0
+94,Minden,2,60.0,30.0
+95,St. Thomas Aquinas,1,30.0,30.0
 96,Independence,1,30.0,30.0
 97,Ascension Episcopal,1,30.0,30.0
 98,Metairie Park Country Day,1,30.0,30.0
 99,Slaughter Community Charter,1,30.0,30.0
 100,Capitol,2,60.0,30.0
 101,Delta Charter,1,30.0,30.0
-102,Broadmoor,7,208.86,29.84
-103,Dutchtown,6,178.99,29.83
-104,Destrehan,6,178.87,29.81
-105,Peabody,6,178.33,29.72
-106,John Curtis Christian,4,117.5,29.38
-107,New Iberia,4,117.5,29.38
-108,Mandeville,4,116.25,29.06
-109,Lakeshore,3,87.14,29.05
-110,Bunkie,2,58.0,29.0
-111,Loranger,3,86.5,28.83
-112,Archbishop Chapelle,8,230.36,28.79
-113,Northlake Christian,2,57.5,28.75
-114,Berwick,2,57.5,28.75
-115,Sam Houston,4,114.82,28.71
-116,St. Amant,6,171.79,28.63
+102,Destrehan,6,178.87,29.81
+103,Peabody,6,178.33,29.72
+104,E.D. White,3,89.0,29.67
+105,Dutchtown,7,206.13,29.45
+106,John Curtis Christian,4,116.79,29.2
+107,Bunkie,2,58.0,29.0
+108,Loranger,3,86.5,28.83
+109,Vidalia,3,86.43,28.81
+110,Archbishop Chapelle,8,230.36,28.79
+111,Sam Houston,4,114.82,28.71
+112,St. Amant,6,171.79,28.63
+113,Glenmora,2,57.14,28.57
+114,New Iberia,5,142.5,28.5
+115,Mandeville,4,113.96,28.49
+116,C.E. Byrd,4,113.75,28.44
 117,Barbe,7,198.89,28.41
 118,Bossier,5,142.0,28.4
 119,Loyola Prep,3,85.0,28.33
-120,Church Point,2,56.5,28.25
-121,Fontainebleau,5,141.07,28.21
-122,C.E. Byrd,4,112.14,28.04
-123,Buckeye,4,112.14,28.04
+120,Lakeshore,3,85.0,28.33
+121,Church Point,2,56.5,28.25
+122,Fontainebleau,5,141.07,28.21
+123,Buckeye,4,112.32,28.08
 124,Madison,2,56.0,28.0
-125,Collegiate Baton Rouge,3,82.5,27.5
-126,Haynes Academy,2,55.0,27.5
-127,Opelousas,5,137.38,27.48
-128,Southside,7,191.57,27.37
-129,Evangel Christian,5,135.0,27.0
-130,Prairieville,2,54.0,27.0
-131,Terrebonne,3,81.0,27.0
-132,Assumption,4,106.86,26.71
-133,Northside,2,53.39,26.7
-134,Riverdale,3,80.0,26.67
-135,Delcambre,3,80.0,26.67
-136,Northwest,1,26.67,26.67
-137,Caldwell Parish,5,132.86,26.57
-138,Lafayette,9,237.5,26.39
-139,Midland,1,26.25,26.25
-140,Lafayette Christian,1,26.25,26.25
-141,Northshore,5,130.57,26.11
-142,Erath,4,103.0,25.75
-143,Dominican,6,154.31,25.72
-144,Live Oak,4,102.54,25.63
-145,McDonogh #35,3,76.67,25.56
-146,Captain Shreve,5,126.96,25.39
-147,East St. John,6,152.0,25.33
-148,Mt. Carmel,5,125.57,25.11
-149,Pineville,7,175.76,25.11
-150,Patterson,4,100.36,25.09
-151,Central Lafourche,5,125.0,25.0
-152,Calvary Baptist,1,25.0,25.0
-153,Green Oaks,1,25.0,25.0
-154,Bolton Academy,1,25.0,25.0
-155,Amite,1,25.0,25.0
-156,N.O. Charter Science and Math,1,25.0,25.0
-157,Kaplan,1,25.0,25.0
-158,Winnfield,1,25.0,25.0
-159,Glenbrook,1,25.0,25.0
-160,Sarah T. Reed,2,50.0,25.0
-161,Port Barre,2,50.0,25.0
-162,South Lafourche,1,25.0,25.0
-163,GEO Next Generation,1,25.0,25.0
-164,Jewel Sumner,1,25.0,25.0
-165,Ascension Christian,2,50.0,25.0
-166,Catholic - N.I.,1,25.0,25.0
-167,Albany,2,49.71,24.86
-168,Lafayette Renaissance Charter Academy,4,99.29,24.82
-169,Natchitoches Central,4,99.05,24.76
-170,Hammond,7,172.61,24.66
-171,Livonia,6,147.14,24.52
-172,Mamou,6,146.07,24.35
-173,Basile,3,73.0,24.33
-174,Kenner Discovery Health Science,2,48.0,24.0
-175,North Webster,4,96.0,24.0
-176,Pine,1,24.0,24.0
-177,Bogalusa,1,24.0,24.0
-178,Cabrini,4,95.54,23.88
-179,Lakeside,3,71.0,23.67
-180,Avoyelles Public Charter,2,47.14,23.57
-181,De La Salle,2,47.0,23.5
-182,Morgan City,3,70.0,23.33
-183,Eunice,4,93.21,23.3
-184,Pope John Paul II,2,46.43,23.21
-185,Academy of Our Lady,4,91.25,22.81
-186,Young Audiences Charter,4,91.0,22.75
-187,Crowley,5,112.86,22.57
-188,Wossman,2,45.0,22.5
-189,Carroll,1,22.5,22.5
-190,Patrick Taylor - Science/Tech.,2,44.5,22.25
+125,Lafayette Renaissance Charter Academy,5,139.29,27.86
+126,Southside,7,194.29,27.76
+127,Collegiate Baton Rouge,3,82.5,27.5
+128,Haynes Academy,2,55.0,27.5
+129,Opelousas,5,137.2,27.44
+130,Northshore,5,135.18,27.04
+131,Prairieville,2,54.0,27.0
+132,Terrebonne,3,81.0,27.0
+133,Assumption,4,107.86,26.96
+134,Evangel Christian,5,134.29,26.86
+135,Northside,2,53.39,26.7
+136,Riverdale,3,80.0,26.67
+137,Delcambre,3,80.0,26.67
+138,Northwest,1,26.67,26.67
+139,Caldwell Parish,5,132.86,26.57
+140,Lafayette,9,237.5,26.39
+141,Midland,1,26.25,26.25
+142,Lafayette Christian,1,26.25,26.25
+143,Dominican,6,157.31,26.22
+144,Avoyelles Public Charter,3,78.14,26.05
+145,Mt. Carmel,5,130.18,26.04
+146,McDonogh #35,3,78.1,26.03
+147,Central Lafourche,5,129.29,25.86
+148,Pineville,8,206.65,25.83
+149,Erath,4,103.0,25.75
+150,Live Oak,4,102.54,25.63
+151,East St. John,6,152.0,25.33
+152,Captain Shreve,5,126.25,25.25
+153,Hammond,7,176.32,25.19
+154,Patterson,4,100.36,25.09
+155,Calvary Baptist,1,25.0,25.0
+156,Green Oaks,1,25.0,25.0
+157,Bolton Academy,1,25.0,25.0
+158,Amite,1,25.0,25.0
+159,N.O. Charter Science and Math,1,25.0,25.0
+160,Kaplan,1,25.0,25.0
+161,Winnfield,1,25.0,25.0
+162,Glenbrook,1,25.0,25.0
+163,Sarah T. Reed,2,50.0,25.0
+164,Port Barre,3,75.0,25.0
+165,South Lafourche,1,25.0,25.0
+166,GEO Next Generation,1,25.0,25.0
+167,Jewel Sumner,2,50.0,25.0
+168,Ascension Christian,2,50.0,25.0
+169,Catholic - N.I.,1,25.0,25.0
+170,Livonia,6,149.14,24.86
+171,Albany,2,49.71,24.86
+172,Natchitoches Central,4,99.05,24.76
+173,Mamou,6,146.79,24.46
+174,Basile,3,73.0,24.33
+175,De La Salle,2,48.43,24.21
+176,Academy of Our Lady,4,96.25,24.06
+177,Kenner Discovery Health Science,2,48.0,24.0
+178,North Webster,4,96.0,24.0
+179,Pine,1,24.0,24.0
+180,Bogalusa,1,24.0,24.0
+181,Cabrini,4,95.54,23.88
+182,Eunice,4,95.25,23.81
+183,Lakeside,3,71.0,23.67
+184,Istrouma,3,70.57,23.52
+185,Morgan City,3,70.0,23.33
+186,Pope John Paul II,2,46.43,23.21
+187,Wossman,2,46.43,23.21
+188,Patrick Taylor - Science/Tech.,2,46.0,23.0
+189,Young Audiences Charter,4,91.0,22.75
+190,Crowley,5,112.86,22.57
 191,H.L. Bourgeois,3,66.33,22.11
 192,Covington,4,88.21,22.05
-193,Ferriday,3,65.0,21.67
-194,Episcopal,3,65.0,21.67
+193,L. W. Higgins,7,152.36,21.77
+194,Ferriday,3,65.0,21.67
 195,Parkway,4,86.39,21.6
-196,Chalmette,6,128.75,21.46
-197,Rapides,1,21.43,21.43
-198,Franklinton,4,85.36,21.34
-199,The Willow School,2,42.5,21.25
-200,L. W. Higgins,6,127.0,21.17
-201,Scotlandville,2,42.14,21.07
-202,Breaux Bridge,3,62.5,20.83
-203,Plaquemine,4,83.0,20.75
-204,West Jefferson,6,123.86,20.64
-205,Donaldsonville,3,61.61,20.54
-206,Warren Easton,3,61.61,20.54
-207,Homer,1,20.0,20.0
-208,Delhi,1,20.0,20.0
-209,Bonnabel,4,80.0,20.0
-210,Covenant Christian,1,20.0,20.0
-211,Welsh,1,20.0,20.0
-212,Woodlawn - B.R.,4,78.08,19.52
-213,DeRidder,5,96.75,19.35
-214,Holy Savior Menard,3,58.0,19.33
-215,John F. Kennedy,3,57.0,19.0
-216,Vinton,2,37.14,18.57
-217,Woodlawn - Shrev.,2,37.0,18.5
-218,Ben Franklin,8,146.17,18.27
-219,Avoyelles,3,54.43,18.14
-220,Bastrop,4,72.0,18.0
-221,Acadiana Christian,1,18.0,18.0
-222,St. Louis Catholic,1,17.14,17.14
-223,Baker,3,51.0,17.0
-224,Rayne,3,50.86,16.95
-225,St. Charles,3,47.5,15.83
-226,Central - B.R.,5,78.75,15.75
-227,Northeast,1,15.0,15.0
-228,Abbeville,1,15.0,15.0
-229,Carencro,4,60.0,15.0
-230,Eleanor McMain,1,15.0,15.0
-231,Sulphur,4,57.14,14.29
-232,A.J. Ellender,2,27.5,13.75
-233,Beekman Charter,3,41.07,13.69
-234,Block,2,25.0,12.5
-235,Belaire,2,21.0,10.5
-236,West St. Mary,1,10.0,10.0
-237,Fisher,1,10.0,10.0
-238,Abramson,4,38.07,9.52
-239,Delhi Charter,2,16.0,8.0
-240,North Iberville,1,7.5,7.5
-241,Franklin,1,7.5,7.5
+196,Chalmette,7,150.18,21.45
+197,Homer,1,21.43,21.43
+198,Rapides,1,21.43,21.43
+199,Scotlandville,2,42.86,21.43
+200,St. Helena College & Career Acad.,1,21.43,21.43
+201,Franklinton,4,85.36,21.34
+202,Episcopal,3,62.0,20.67
+203,West Jefferson,6,123.86,20.64
+204,Donaldsonville,3,61.61,20.54
+205,The Willow School,2,41.0,20.5
+206,Bonnabel,4,81.43,20.36
+207,Avoyelles,4,81.43,20.36
+208,Plaquemine,4,80.71,20.18
+209,Breaux Bridge,3,60.0,20.0
+210,Delhi,1,20.0,20.0
+211,Covenant Christian,1,20.0,20.0
+212,Welsh,1,20.0,20.0
+213,Warren Easton,3,59.46,19.82
+214,Woodlawn - B.R.,4,78.08,19.52
+215,DeRidder,5,96.75,19.35
+216,Holy Savior Menard,3,58.0,19.33
+217,John F. Kennedy,3,57.0,19.0
+218,Vinton,2,37.14,18.57
+219,Ben Franklin,8,148.1,18.51
+220,Woodlawn - Shrev.,2,37.0,18.5
+221,Eleanor McMain,2,36.43,18.21
+222,Bastrop,4,72.0,18.0
+223,Acadiana Christian,1,18.0,18.0
+224,Carroll,1,18.0,18.0
+225,A.J. Ellender,3,52.5,17.5
+226,Baker,3,51.86,17.29
+227,St. Louis Catholic,1,17.14,17.14
+228,Rayne,3,50.86,16.95
+229,St. Charles,3,46.0,15.33
+230,Abbeville,1,15.0,15.0
+231,Fisher,1,15.0,15.0
+232,Thomas Jefferson,1,15.0,15.0
+233,Carencro,4,59.29,14.82
+234,Central - B.R.,5,72.75,14.55
+235,Sulphur,4,57.14,14.29
+236,Beekman Charter,3,41.07,13.69
+237,Northeast,1,12.86,12.86
+238,Block,2,25.0,12.5
+239,West St. Mary,1,10.0,10.0
+240,Abramson,4,38.07,9.52
+241,Belaire,2,18.86,9.43
+242,Delhi Charter,2,16.0,8.0
+243,Franklin,1,7.5,7.5
+244,North Iberville,1,6.0,6.0

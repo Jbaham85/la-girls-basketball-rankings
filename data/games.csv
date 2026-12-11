@@ -650,7 +650,7 @@ date,team,opponent,team_score,opponent_score
 12/3/2026,Natchitoches Central,Midland,38,60
 12/3/2026,New Iberia,Teurlings Catholic,35,44
 12/3/2026,Northshore,Louise McGehee,70,43
-12/3/2026,Ouachita Parish,Carroll,48,31
+12/3/2026,Ouachita Parish,Carroll,37,24
 12/3/2026,Parkway,Merryville,25,59
 12/3/2026,Pineville,Jena,41,61
 12/3/2026,Ruston,El Dorado - AR - AAA,65,29
@@ -842,6 +842,7 @@ date,team,opponent,team_score,opponent_score
 12/5/2026,Northshore,Isidore Newman,56,58
 12/5/2026,Parkway,Northwest,25,49
 12/5/2026,Peabody,Leesville,71,66
+12/5/2026,Ponchatoula,Harrison Central - MS - MHSAA,29,67
 12/5/2026,Sam Houston,Washington-Marion,37,42
 12/5/2026,Southside,Walker,10,51
 12/5/2026,St. Joseph's Academy,Madison-Ridgeland Academy - MS - MAIS,30,56
@@ -909,6 +910,7 @@ date,team,opponent,team_score,opponent_score
 12/7/2026,Evangel Christian,North DeSoto,47,45
 12/7/2026,Hammond,Collegiate Baton Rouge,58,12
 12/7/2026,John Ehret,West St. John,40,31
+12/7/2026,L. W. Higgins,Haynes Academy,26,47
 12/7/2026,Parkway,Magnolia School of Excellence,60,8
 12/7/2026,Pineville,Buckeye,52,53
 12/7/2026,Prairieville,Terrebonne,34,67
@@ -1050,7 +1052,7 @@ date,team,opponent,team_score,opponent_score
 12/8/2026,East Beauregard,Welsh,63,45
 12/8/2026,Episcopal,St. Helena College & Career Acad.,33,37
 12/8/2026,Ferriday,Block,58,24
-12/8/2026,Fisher,Metairie Park Country Day,18,34
+12/8/2026,Fisher,Metairie Park Country Day,20,34
 12/8/2026,Franklin,Jeanerette,22,57
 12/8/2026,Lakeside,Plain Dealing,38,59
 12/8/2026,Madison,Lincoln Preparatory School,28,22
@@ -1060,6 +1062,8 @@ date,team,opponent,team_score,opponent_score
 12/8/2026,Delta Charter,General Trass,38,43
 12/8/2026,Vermilion Catholic,Westminster Christian,46,34
 12/9/2026,Phoenix,Northshore,27,63
+12/9/2026,Holden,Walker,13,60
+12/9/2026,Oak Hill,JS Clark Leadership Academy,28,78
 12/9/2026,Acadiana,Ascension Catholic,62,12
 12/9/2026,Archbishop Chapelle,Lakeshore,47,22
 12/9/2026,Ben Franklin,St. Mary's Academy,23,27
@@ -1067,6 +1071,7 @@ date,team,opponent,team_score,opponent_score
 12/9/2026,Central - B.R.,Dunham,14,60
 12/9/2026,Central Lafourche,A.J. Ellender,60,8
 12/9/2026,Dominican,George Washington Carver,41,47
+12/9/2026,Dutchtown,West Feliciana,49,51
 12/9/2026,L. W. Higgins,South Plaquemines,13,42
 12/9/2026,Lafayette,Lafayette Christian,21,60
 12/9/2026,Live Oak,Albany,47,62
@@ -1082,6 +1087,8 @@ date,team,opponent,team_score,opponent_score
 12/9/2026,Assumption,St. John,40,33
 12/9/2026,Bossier,Red River,42,51
 12/9/2026,Broadmoor,East Iberville,51,27
+12/9/2026,Eleanor McMain,Booker T. Washington - N.O.,18,67
+12/9/2026,Lafayette Renaissance Charter Academy,Patterson,55,46
 12/9/2026,Livonia,Church Point,37,39
 12/9/2026,Madison Prep,Plaquemine,75,24
 12/9/2026,Neville,Richwood,52,19
@@ -1093,7 +1100,38 @@ date,team,opponent,team_score,opponent_score
 12/9/2026,Cabrini,Pope John Paul II,51,37
 12/9/2026,Collegiate Baton Rouge,St. James,21,33
 12/9/2026,Marksville,Ouachita Christian,18,58
+12/9/2026,Thomas Jefferson,Metairie Park Country Day,33,37
 12/9/2026,Catholic - N.I.,Centerville,52,5
 12/9/2026,Delcambre,Ascension Episcopal,41,18
 12/9/2026,Episcopal,Central Private,36,46
 12/9/2026,Glenmora,Northwood - Lena,53,43
+12/10/2026,Claiborne Christian,Beekman Charter,50,23
+12/10/2026,Johnson Bayou,Sulphur,40,38
+12/10/2026,Pleasant Hill,Woodlawn - Shrev.,48,41
+12/10/2026,Saline,Weston,28,47
+12/10/2026,Simpson,Natchitoches Central,57,17
+12/10/2026,Choudrant,Anacoco,46,57
+12/10/2026,Hathaway,Grand Lake,77,41
+12/10/2026,Negreet,Oak Hill,16,66
+12/10/2026,Simsboro,Sterlington,18,52
+12/10/2026,Chalmette,Destrehan,28,53
+12/10/2026,Denham Springs,Doyle,46,42
+12/10/2026,Haughton,Union Parish,49,48
+12/10/2026,New Iberia,Cecilia,35,40
+12/10/2026,Pineville,Glenmora,46,40
+12/10/2026,Ruston,Rosepine,61,30
+12/10/2026,St. Joseph's Academy,Glen Oaks,51,39
+12/10/2026,A.J. Ellender,South Terrebonne,7,49
+12/10/2026,Acadiana Renaissance Charter,Abbeville,51,42
+12/10/2026,North Vermilion,Jennings,46,49
+12/10/2026,West Ouachita,Jena,69,61
+12/10/2026,Berwick,Capitol,54,7
+12/10/2026,Iota,Welsh,62,27
+12/10/2026,Istrouma,East Iberville,38,46
+12/10/2026,Jewel Sumner,Slaughter Community Charter,46,31
+12/10/2026,Avoyelles,East Beauregard,34,64
+12/10/2026,Avoyelles Public Charter,Opelousas Catholic,37,13
+12/10/2026,Port Barre,Ascension Episcopal,27,8
+12/10/2026,St. Helena College & Career Acad.,South Plaquemines,30,33
+12/10/2026,Vidalia,Delta Charter,55,13
+12/10/2026,Louise McGehee,St. Martin's Episcopal,56,16
