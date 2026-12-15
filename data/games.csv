@@ -404,7 +404,7 @@ date,team,opponent,team_score,opponent_score
 11/30/2026,Word of God Academy,Grace Christian,36,46
 11/30/2026,Doyline,Family Community,17,58
 11/30/2026,Providence Classical Academy,Ouachita Christian,31,53
-11/30/2026,Simsboro,Jonesboro-Hodge,34,48
+11/30/2026,Simsboro,Jonesboro-Hodge,48,34
 11/30/2026,Weston,Caldwell Parish,52,48
 11/30/2026,Airline,Woodlawn - Shrev.,57,18
 11/30/2026,Alexandria,Bolton Academy,54,8
@@ -1070,7 +1070,7 @@ date,team,opponent,team_score,opponent_score
 12/9/2026,Bonnabel,Lord Beaconsfield Landry,2,0
 12/9/2026,Central - B.R.,Dunham,14,60
 12/9/2026,Central Lafourche,A.J. Ellender,60,8
-12/9/2026,Dominican,George Washington Carver,41,47
+12/9/2026,Dominican,George Washington Carver,47,41
 12/9/2026,Dutchtown,West Feliciana,49,51
 12/9/2026,L. W. Higgins,South Plaquemines,13,42
 12/9/2026,Lafayette,Lafayette Christian,21,60
@@ -1105,33 +1105,254 @@ date,team,opponent,team_score,opponent_score
 12/9/2026,Delcambre,Ascension Episcopal,41,18
 12/9/2026,Episcopal,Central Private,36,46
 12/9/2026,Glenmora,Northwood - Lena,53,43
+12/10/2026,Calvin,Grant,67,46
 12/10/2026,Claiborne Christian,Beekman Charter,50,23
+12/10/2026,Elizabeth,Bell City,28,76
+12/10/2026,Evans,Leesville,73,77
+12/10/2026,Hackberry,Merryville,17,63
 12/10/2026,Johnson Bayou,Sulphur,40,38
+12/10/2026,Northside Christian,Delcambre,37,7
+12/10/2026,Plainview,DeRidder,44,43
 12/10/2026,Pleasant Hill,Woodlawn - Shrev.,48,41
 12/10/2026,Saline,Weston,28,47
 12/10/2026,Simpson,Natchitoches Central,57,17
+12/10/2026,St. Joseph's - Plaucheville,North Central,29,61
 12/10/2026,Choudrant,Anacoco,46,57
+12/10/2026,Converse,Northwood - Shrev.,36,52
+12/10/2026,Family Community,St. Frederick,39,33
 12/10/2026,Hathaway,Grand Lake,77,41
+12/10/2026,Hicks,Many,50,68
+12/10/2026,Lacassine,Iowa,38,73
 12/10/2026,Negreet,Oak Hill,16,66
+12/10/2026,Pitkin,South Beauregard,46,47
 12/10/2026,Simsboro,Sterlington,18,52
+12/10/2026,Zwolle,Benton,33,30
+12/10/2026,Alexandria,Franklin Parish,46,30
+12/10/2026,Barbe,Kinder,82,55
+12/10/2026,C.E. Byrd,Logansport,25,48
 12/10/2026,Chalmette,Destrehan,28,53
+12/10/2026,Covington,Edna Karr,29,56
 12/10/2026,Denham Springs,Doyle,46,42
+12/10/2026,East St. John,Ascension Catholic,56,66
+12/10/2026,Fontainebleau,Salmen,36,53
+12/10/2026,Hammond,Loranger,26,48
 12/10/2026,Haughton,Union Parish,49,48
+12/10/2026,John Ehret,Kenner Discovery Health Science,34,20
 12/10/2026,New Iberia,Cecilia,35,40
 12/10/2026,Pineville,Glenmora,46,40
+12/10/2026,Ponchatoula,Prairieville,65,40
+12/10/2026,Riverdale,Warren Easton,45,33
 12/10/2026,Ruston,Rosepine,61,30
+12/10/2026,Southside,Lake Arthur,34,44
+12/10/2026,St. Amant,Brusly,46,37
 12/10/2026,St. Joseph's Academy,Glen Oaks,51,39
+12/10/2026,Walker,Albany,52,24
+12/10/2026,West Jefferson,St. Mary's Academy,25,37
 12/10/2026,A.J. Ellender,South Terrebonne,7,49
+12/10/2026,Abramson,Helix Mentorship Academy,53,40
 12/10/2026,Acadiana Renaissance Charter,Abbeville,51,42
+12/10/2026,E.D. White,Haynes Academy,41,28
+12/10/2026,Lake Charles College Prep,St. Edmund,46,38
 12/10/2026,North Vermilion,Jennings,46,49
+12/10/2026,Plaquemine,GEO Next Generation,25,54
+12/10/2026,Teurlings Catholic,Vermilion Catholic,50,42
+12/10/2026,Tioga,Westlake,28,35
 12/10/2026,West Ouachita,Jena,69,61
+12/10/2026,Belaire,Catholic - P.C.,21,42
 12/10/2026,Berwick,Capitol,54,7
+12/10/2026,Bunkie,Holy Savior Menard,52,26
 12/10/2026,Iota,Welsh,62,27
 12/10/2026,Istrouma,East Iberville,38,46
 12/10/2026,Jewel Sumner,Slaughter Community Charter,46,31
+12/10/2026,Loyola Prep,Calvary Baptist,54,43
+12/10/2026,Sarah T. Reed,Fisher,53,26
+12/10/2026,University Lab,Southern Lab,52,61
+12/10/2026,Vandebilt Catholic,White Castle,40,62
+12/10/2026,Walter L. Cohen,St. Katharine Drexel,30,18
 12/10/2026,Avoyelles,East Beauregard,34,64
 12/10/2026,Avoyelles Public Charter,Opelousas Catholic,37,13
+12/10/2026,Caldwell Parish,Lakeview,29,32
+12/10/2026,Delhi Charter,General Trass,48,44
+12/10/2026,Madison,Richwood,27,62
+12/10/2026,Oakdale,Pickering,44,46
 12/10/2026,Port Barre,Ascension Episcopal,27,8
 12/10/2026,St. Helena College & Career Acad.,South Plaquemines,30,33
 12/10/2026,Vidalia,Delta Charter,55,13
 12/10/2026,Louise McGehee,St. Martin's Episcopal,56,16
+12/11/2026,Calvin,Caldwell Parish,65,50
+12/11/2026,Dodson,Downsville,43,14
+12/11/2026,Ebarb,Plain Dealing,52,36
+12/11/2026,Elizabeth,Grand Lake,44,56
+12/11/2026,Evans,Hackberry,59,27
+12/11/2026,Hornbeck,St. Mary's,54,14
+12/11/2026,La. School for Deaf,Fox - OK - OSSAA,22,66
+12/11/2026,Maurepas,Live Oak,21,51
+12/11/2026,Northside Christian,Grace Christian,70,19
+12/11/2026,Phoenix,Amite,33,63
+12/11/2026,Pleasant Hill,Airline,43,45
+12/11/2026,Reeves,St. Louis Catholic,63,35
+12/11/2026,Saline,North Webster,45,29
+12/11/2026,Simpson,Franklin Parish,70,41
+12/11/2026,South Cameron,Basile,36,40
+12/11/2026,St. Joseph's - Plaucheville,Avoyelles Public Charter,30,47
+12/11/2026,Summerfield,Doyline,32,24
+12/11/2026,Tensas,Madison,29,38
+12/11/2026,Castor,Glenbrook,49,31
+12/11/2026,Fairview,Barbe,76,71
+12/11/2026,Florien,Benton,40,50
+12/11/2026,Pitkin,Tioga,47,50
+12/11/2026,Quitman,St. Frederick,67,17
+12/11/2026,Simsboro,Lakeside,42,37
+12/11/2026,Stanley,Weston,37,43
+12/11/2026,Zwolle,Washington-Marion,35,36
+12/11/2026,Acadiana,Covenant Christian,60,12
+12/11/2026,Alexandria,Westlake,37,41
+12/11/2026,Bonnabel,Young Audiences Charter,29,41
+12/11/2026,C.E. Byrd,Anacoco,19,61
+12/11/2026,Captain Shreve,Wossman,47,49
+12/11/2026,Central - B.R.,Broadmoor,39,69
+12/11/2026,Chalmette,Salmen,27,64
+12/11/2026,Dominican,The Willow School,47,32
+12/11/2026,Dutchtown,H.L. Bourgeois,51,42
+12/11/2026,Evangel Christian,Donaldsonville,44,27
+12/11/2026,Hahnville,Prairieville,44,33
+12/11/2026,Haughton,Cedar Creek,39,38
+12/11/2026,Huntington,Delhi,67,32
+12/11/2026,John Curtis Christian,Terrebonne,69,47
+12/11/2026,L. W. Higgins,Eleanor McMain,47,9
+12/11/2026,Liberty,St. Michael the Archangel,64,27
+12/11/2026,New Iberia,Lafayette Renaissance Charter Academy,38,30
+12/11/2026,Northshore,George Washington Carver,67,53
+12/11/2026,Peabody,Winnfield,59,32
+12/11/2026,Riverdale,Thibodaux,15,61
+12/11/2026,Sam Houston,Teurlings Catholic,44,47
+12/11/2026,Southside,Bell City,39,58
+12/11/2026,Warren Easton,Kenner Discovery Health Science,41,31
+12/11/2026,West Jefferson,West St. John,9,55
+12/11/2026,Woodlawn - B.R.,Parkview Baptist,36,56
+12/11/2026,Zachary,Midland,75,33
+12/11/2026,Acadiana Renaissance Charter,Ascension Episcopal,51,16
+12/11/2026,Archbishop Hannan,Our Lady Academy - MS - MHSAA,68,77
+12/11/2026,Assumption,Port Allen,49,30
+12/11/2026,Beau Chene,JS Clark Leadership Academy,11,53
+12/11/2026,Booker T. Washington - Shr.,Magnolia School of Excellence,50,19
+12/11/2026,Breaux Bridge,Eunice,36,43
+12/11/2026,Carencro,Northwest,47,59
+12/11/2026,David Thibodaux,Vermilion Catholic,46,36
+12/11/2026,Morgan City,Houma Christian,38,54
+12/11/2026,N.O. Charter Science and Math,Morris Jeff,11,34
+12/11/2026,North DeSoto,Bolton Academy,59,36
+12/11/2026,Opelousas,Ville Platte,30,44
+12/11/2026,Pearl River,Pope John Paul II,42,17
+12/11/2026,Rayne,Church Point,12,71
+12/11/2026,South Terrebonne,Central Catholic,47,36
+12/11/2026,Southwood,Logansport,43,35
+12/11/2026,St. Scholastica,Acad. of Sacred Heart - N.O.,56,49
+12/11/2026,Woodlawn - Shrev.,Jonesboro-Hodge,28,34
+12/11/2026,Berwick,False River,64,7
+12/11/2026,Bogalusa,Independence,27,37
+12/11/2026,Buckeye,Rosepine,38,65
+12/11/2026,Crowley,DeRidder,41,60
+12/11/2026,Glen Oaks,Central Private,44,49
+12/11/2026,Loranger,Pine,29,37
+12/11/2026,Loyola Prep,Mansfield,23,46
+12/11/2026,Lutcher,East Iberville,37,53
+12/11/2026,Mamou,Oberlin,43,46
+12/11/2026,Marksville,Catholic - P.C.,52,41
+12/11/2026,Patrick Taylor - Science/Tech.,Fisher,23,18
+12/11/2026,Patterson,Hanson Memorial,62,43
+12/11/2026,Pine Prairie,Ascension Christian,59,50
+12/11/2026,St. Martinville,Franklin,44,29
+12/11/2026,Catholic - N.I.,West St. Mary,49,16
+12/11/2026,D'Arbonne Woods Charter,Lincoln Preparatory School,49,12
+12/11/2026,Delhi Charter,Block,44,33
+12/11/2026,East Beauregard,Merryville,32,70
+12/11/2026,French Settlement,Springfield,61,50
+12/11/2026,Green Oaks,Lakeview,39,53
+12/11/2026,Isidore Newman,Louise McGehee,44,37
+12/11/2026,Northlake Christian,Varnado,35,33
+12/11/2026,Rapides,Montgomery,64,28
+12/11/2026,Red River,Arcadia,41,56
+12/11/2026,St. John,St. Martin's Episcopal,53,12
+12/12/2026,Ebarb,Castor,58,46
+12/12/2026,Fairview,Iowa,58,57
+12/12/2026,Florien,Washington-Marion,34,45
+12/12/2026,Hathaway,Lake Arthur,55,66
+12/12/2026,Hicks,Northwood - Shrev.,36,33
+12/12/2026,Lacassine,Barbe,59,67
+12/12/2026,Oak Hill,Montgomery,54,20
+12/12/2026,Quitman,Union Parish,44,54
+12/12/2026,Zwolle,Many,43,47
+12/12/2026,Airline,JS Clark Leadership Academy,25,65
+12/12/2026,Captain Shreve,Booker T. Washington - Shr.,45,29
+12/12/2026,Chalmette,Kenner Discovery Health Science,48,35
+12/12/2026,Denham Springs,Walker,39,37
+12/12/2026,Destrehan,Salmen,57,58
+12/12/2026,East Jefferson,Booker T. Washington - N.O.,52,36
+12/12/2026,Evangel Christian,Lakeview,38,43
+12/12/2026,Fontainebleau,Pine,33,32
+12/12/2026,Huntington,Wossman,50,41
+12/12/2026,Live Oak,French Settlement,43,48
+12/12/2026,Mt. Carmel,Warren Easton,52,22
+12/12/2026,Natchitoches Central,Franklin Parish,38,31
+12/12/2026,Parkway,Mansfield,25,44
+12/12/2026,Parkway,Green Oaks,58,31
+12/12/2026,Peabody,Pickering,43,41
+12/12/2026,Riverdale,Belle Chasse,30,58
+12/12/2026,Acadiana Renaissance Charter,Erath,58,26
+12/12/2026,Eleanor McMain,Sarah T. Reed,5,50
+12/12/2026,John F. Kennedy,Lutcher,28,29
+12/12/2026,Leesville,South Beauregard,35,71
+12/12/2026,Southwood,Delhi,56,23
+12/12/2026,The Willow School,Haynes Academy,30,42
+12/12/2026,Woodlawn - Shrev.,Donaldsonville,42,25
+12/12/2026,Albany,Doyle,60,49
+12/12/2026,Baker,Catholic - P.C.,38,54
+12/12/2026,Jena,Mangham,59,48
+12/12/2026,D'Arbonne Woods Charter,Cedar Creek,26,56
+12/12/2026,Glenmora,Ouachita Christian,38,53
+12/12/2026,Glenbrook,Plain Dealing,18,52
+12/14/2026,Calvin,Haughton,18,52
+12/14/2026,Dodson,Converse,4,56
+12/14/2026,Georgetown,Simpson,33,54
+12/14/2026,Hackberry,Pickering,22,49
+12/14/2026,Johnson Bayou,DeQuincy,45,15
+12/14/2026,Phoenix,Northlake Christian,29,38
+12/14/2026,Plainview,Rapides,25,45
+12/14/2026,Reeves,Westminster Christian,65,26
+12/14/2026,St. Joseph's - Plaucheville,Sacred Heart,40,54
+12/14/2026,Word of God Academy,Holy Savior Menard,23,41
+12/14/2026,Castor,St. Mary's,51,36
+12/14/2026,Choudrant,Simsboro,43,40
+12/14/2026,Doyline,Hicks,16,52
+12/14/2026,Florien,Hathaway,52,76
+12/14/2026,Archbishop Chapelle,Warren Easton,43,31
+12/14/2026,Bonnabel,The Willow School,47,46
+12/14/2026,C.E. Byrd,Woodlawn - Shrev.,37,36
+12/14/2026,Captain Shreve,Arcadia,43,57
+12/14/2026,Central - B.R.,Live Oak,26,62
+12/14/2026,Covington,Lakeshore,45,35
+12/14/2026,Denham Springs,Madison Prep,53,43
+12/14/2026,Destrehan,Slidell,42,53
+12/14/2026,East Jefferson,Salmen,42,65
+12/14/2026,L. W. Higgins,West St. John,21,45
+12/14/2026,Northshore,Eleanor McMain,50,2
+12/14/2026,Ponchatoula,Varnado,65,23
+12/14/2026,West Monroe,Vidalia,62,8
+12/14/2026,A.J. Ellender,De La Salle,2,0
+12/14/2026,Cecilia,Bunkie,44,27
+12/14/2026,Lafayette Renaissance Charter Academy,Opelousas Catholic,55,25
+12/14/2026,Leesville,East Beauregard,73,51
+12/14/2026,West Ouachita,Sterlington,46,61
+12/14/2026,Westgate,Abbeville,39,44
+12/14/2026,Young Audiences Charter,Lord Beaconsfield Landry,2,0
+12/14/2026,Berwick,Delcambre,48,18
+12/14/2026,Marksville,Northwood - Lena,40,21
+12/14/2026,North Webster,Lakeside,37,38
+12/14/2026,Vandebilt Catholic,West St. Mary,44,9
+12/14/2026,Delhi Charter,St. Frederick,37,38
+12/14/2026,Northeast,Central Private,37,67
+12/14/2026,Pine,Tylertown - MS - MHSAA,30,33
+12/14/2026,Richwood,Delhi,36,34
+12/14/2026,East Feliciana,Kentwood,37,25
+12/15/2026,East Jefferson,De La Salle,2,0
