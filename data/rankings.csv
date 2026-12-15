@@ -1,57 +1,4 @@
 rank,team,division,type,wins,losses,games_played,power_points,rating
-1,Weston,B,N/A,10,2,12,436.90,36.41
-2,Hathaway,B,N/A,11,4,15,530.35,35.36
-3,Fairview,B,N/A,9,4,13,451.33,34.72
-4,Zwolle,B,N/A,8,6,14,461.54,32.97
-5,Lacassine,B,N/A,7,5,12,384.81,32.07
-6,Quitman,B,N/A,9,5,14,442.10,31.58
-7,Pitkin,B,N/A,10,6,16,499.60,31.23
-8,Family Community,B,N/A,4,2,6,186.83,31.14
-9,Choudrant,B,N/A,8,4,12,369.42,30.78
-10,Castor,B,N/A,8,6,14,412.45,29.46
-11,Oak Hill,B,N/A,8,7,15,440.37,29.36
-12,Hicks,B,N/A,6,8,14,393.31,28.09
-13,Stanley,B,N/A,7,5,12,330.25,27.52
-14,Holden,B,N/A,6,6,12,325.50,27.13
-15,Harrisonburg,B,N/A,5,5,10,258.00,25.80
-16,Florien,B,N/A,6,10,16,411.64,25.73
-17,Providence Classical Academy,B,N/A,2,10,12,282.71,23.56
-18,Converse,B,N/A,5,7,12,269.61,22.47
-19,Simsboro,B,N/A,4,8,12,266.93,22.24
-20,Grace Christian,B,N/A,5,5,10,209.83,20.98
-21,Doyline,B,N/A,3,9,12,246.79,20.57
-22,Forest,B,N/A,1,3,4,69.86,17.46
-23,Monterey,B,N/A,1,6,7,114.68,16.38
-24,Downsville,B,N/A,0,9,9,141.50,15.72
-25,Negreet,B,N/A,0,8,8,117.61,14.70
-1,Calvin,C,N/A,12,3,15,551.62,36.77
-2,Simpson,C,N/A,13,2,15,534.86,35.66
-3,Ebarb,C,N/A,10,2,12,400.36,33.36
-4,Saline,C,N/A,9,5,14,450.79,32.20
-5,Reeves,C,N/A,9,5,14,428.80,30.63
-6,Family Christian,C,N/A,9,3,12,362.92,30.24
-7,Claiborne Christian,C,N/A,6,3,9,254.70,28.30
-8,Hornbeck,C,N/A,6,3,9,248.35,27.59
-9,Georgetown,C,N/A,8,4,12,327.79,27.32
-10,Evans,C,N/A,6,5,11,297.22,27.02
-11,Johnson Bayou,C,N/A,6,5,11,297.06,27.01
-12,Tensas,C,N/A,3,4,7,184.79,26.40
-13,Pleasant Hill,C,N/A,6,8,14,351.91,25.14
-14,Elizabeth,C,N/A,4,8,12,291.33,24.28
-15,Northside Christian,C,N/A,5,4,9,215.03,23.89
-16,St. Joseph's - Plaucheville,C,N/A,3,8,11,259.54,23.59
-17,Singer,C,N/A,3,7,10,234.97,23.50
-18,Dodson,C,N/A,4,6,10,233.42,23.34
-19,Plainview,C,N/A,4,6,10,224.77,22.48
-20,Hackberry,C,N/A,2,7,9,201.13,22.35
-21,Phoenix,C,N/A,2,9,11,244.62,22.24
-22,South Cameron,C,N/A,1,4,5,109.76,21.95
-23,Summerfield,C,N/A,2,7,9,175.39,19.49
-24,Starks,C,N/A,2,8,10,191.75,19.18
-25,Maurepas,C,N/A,1,6,7,125.81,17.97
-26,Gibsland-Coleman,C,N/A,0,8,8,136.07,17.01
-27,La. School for Deaf,C,N/A,0,6,6,100.71,16.79
-28,Word of God Academy,C,N/A,1,11,12,185.81,15.48
 1,Haughton,I,Non-Select,9,0,9,393.82,43.76
 2,Denham Springs,I,Non-Select,8,0,8,349.58,43.70
 3,Ruston,I,Non-Select,3,0,3,126.75,42.25
@@ -357,7 +304,7 @@ rank,team,division,type,wins,losses,games_played,power_points,rating
 30,Northwood - Lena,IV,Select,4,5,9,190.47,21.16
 31,Ascension Episcopal,IV,Select,0,4,4,84.33,21.08
 32,Highland Baptist,IV,Select,0,4,4,78.17,19.54
-33,Delhi Charter,IV,Select,4,6,10,192.50,19.25
+33,Delhi Charter,IV,Select,4,6,10,191.00,19.10
 34,Lincoln Preparatory School,IV,Select,1,5,6,114.40,19.07
 35,St. Martin's Episcopal,IV,Select,1,5,6,114.43,19.07
 36,Block,IV,Select,0,7,7,109.00,15.57
