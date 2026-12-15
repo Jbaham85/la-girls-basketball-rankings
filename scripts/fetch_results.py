@@ -69,7 +69,10 @@ def extract_games(html):
 
         if not score_text:
             continue
-
+        if "Evans" in school or "Leesville" in school:
+            print("DEBUG ROW")
+            print([c.get_text(" ", strip=True) for c in cells])
+        
         score = parse_score(score_text)
 
         if not score:
