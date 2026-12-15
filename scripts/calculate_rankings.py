@@ -123,13 +123,15 @@ def calculate_rankings():
     rankings = []
     for name in played:
         entry = teams[normalized(name)]
+        if entry["division"] not in DIVISION_ORDER:
+            continue  # B/C affect opponent records but are not ranked.
         rankings.append({
             'team': name, 'division': entry['division'], 'type': entry['type'],
             'wins': wins[name], 'losses': losses[name],
             'games_played': played[name], 'power_points': rounded(points[name]),
             'rating': rounded(points[name] / played[name]),
         })
-    # Rank separately by Division and Select/Non-Select; B and C have N/A type.
+    # Rank only Divisions I-IV, separated by Select/Non-Select.
     groups = defaultdict(list)
     for row in rankings:
         groups[(row['division'], row['type'])].append(row)
@@ -153,7 +155,7 @@ def calculate_rankings():
     print(f'Loaded {len(teams)} master schools; counted {len(games)} unique eligible games.')
     print(f'Skipped {out_of_state} explicitly labeled out-of-state rows and {duplicates} duplicates.')
     print(f'Ranked {len(output)} schools; {len(unmatched)} unmatched names logged to {UNMATCHED_FILE}.')
-    print('NOTE: Division bonus +2 and B/C cross-class bonus need verification against LHSAA rules.')
+    print('NOTE: Classification bonuses involving B/C are not applied; verify rules before treating ratings as official.')
 
 
 if __name__ == '__main__':
