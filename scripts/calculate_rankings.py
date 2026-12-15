@@ -1,203 +1,160 @@
 #!/usr/bin/env python3
+"""Calculate Louisiana girls basketball power ratings from season game results.
 
+Place girls_basketball_master_corrected.csv in repository root, alongside data/games.csv.
+Class B/C bonus treatment is provisional: no classification bonus is applied
+for cross-group games involving B/C until the rule is verified.
+"""
 import csv
+import re
 from collections import defaultdict
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
 
-TEAMS_FILE = "girls_basketball_alignment_2026_2027.csv"
-GAMES_FILE = "data/games.csv"
-OUTPUT_FILE = "data/rankings.csv"
-
-DIVISION_ORDER = {
-    "IV": 1,
-    "III": 2,
-    "II": 3,
-    "I": 4
+TEAMS_FILE = Path('girls_basketball_master_corrected.csv')
+GAMES_FILE = Path('data/games.csv')
+OUTPUT_FILE = Path('data/rankings.csv')
+UNMATCHED_FILE = Path('data/unmatched_teams.csv')
+DIVISION_ORDER = {'IV': 1, 'III': 2, 'II': 3, 'I': 4}
+# Keep this mapping limited to verified name equivalences.
+ALIASES = {
+    # 'LHSAA results name': 'Master CSV name',
 }
+OUT_OF_STATE = re.compile(r'\s-\s(?:TX|MS|AL|AR|OK|FL|GA|TN)\s-\s', re.I)
+
+
+def normalized(name):
+    return ' '.join(name.strip().split()).casefold()
 
 
 def load_teams():
+    with TEAMS_FILE.open(newline='', encoding='utf-8-sig') as file:
+        rows = list(csv.DictReader(file))
     teams = {}
-
-    with open(TEAMS_FILE, encoding="utf-8-sig") as f:
-        reader = csv.DictReader(f)
-
-        for row in reader:
-            teams[row["School"]] = {
-                "division": row["Division"],
-                "type": row["Type"]
-            }
-
+    for row in rows:
+        name = row['School'].strip()
+        key = normalized(name)
+        if key in teams:
+            raise ValueError(f'Duplicate school in master CSV: {name}')
+        teams[key] = {'name': name, 'division': row['Division'].strip(),
+                      'type': row['Type'].strip()}
     return teams
 
 
-def load_games():
-    games = []
-
-    with open(GAMES_FILE, encoding="utf-8-sig") as f:
-        reader = csv.DictReader(f)
-
-        for row in reader:
-            games.append(row)
-
-    return games
+def canonical(name, teams):
+    key = normalized(ALIASES.get(name.strip(), name))
+    return teams[key]['name'] if key in teams else None
 
 
-def calculate_records(games):
-    wins = defaultdict(int)
-    losses = defaultdict(int)
-
-    for game in games:
-
-        team = game["team"]
-        opponent = game["opponent"]
-
-        team_score = int(game["team_score"])
-        opponent_score = int(game["opponent_score"])
-
-        if team_score > opponent_score:
-            wins[team] += 1
-            losses[opponent] += 1
-        else:
-            wins[opponent] += 1
-            losses[team] += 1
-
-    return wins, losses
-
-
-def winning_percentage(team, wins, losses):
-
-    total_games = wins[team] + losses[team]
-
-    if total_games == 0:
-        return 0.0
-
-    return wins[team] / total_games
+def load_games(teams):
+    accepted = []
+    seen = set()
+    unmatched = defaultdict(int)
+    out_of_state = 0
+    duplicates = 0
+    with GAMES_FILE.open(newline='', encoding='utf-8-sig') as file:
+        for row in csv.DictReader(file):
+            raw_a, raw_b = row['team'].strip(), row['opponent'].strip()
+            if OUT_OF_STATE.search(raw_a) or OUT_OF_STATE.search(raw_b):
+                out_of_state += 1
+                continue
+            a, b = canonical(raw_a, teams), canonical(raw_b, teams)
+            if not a or not b:
+                if not a: unmatched[raw_a] += 1
+                if not b: unmatched[raw_b] += 1
+                continue
+            if a == b:
+                continue
+            try:
+                score_a, score_b = int(row['team_score']), int(row['opponent_score'])
+            except (ValueError, TypeError):
+                continue
+            if score_a == score_b:
+                continue
+            date = row['date'].strip()
+            # The site may list each game from both teams' perspectives.
+            key = (date, tuple(sorted(((a, score_a), (b, score_b)))))
+            if key in seen:
+                duplicates += 1
+                continue
+            seen.add(key)
+            accepted.append((a, b, score_a, score_b))
+    return accepted, unmatched, out_of_state, duplicates
 
 
 def classification_bonus(team, opponent, teams):
-
-    if team not in teams:
-        return 0
-
-    if opponent not in teams:
-        return 0
-
-    team_div = teams[team]["division"]
-    opp_div = teams[opponent]["division"]
-
-    if DIVISION_ORDER.get(opp_div, 0) > DIVISION_ORDER.get(team_div, 0):
-        return 2
-
+    a = teams[normalized(team)]['division']
+    b = teams[normalized(opponent)]['division']
+    # Retain the prior script's +2 higher-division rule for I-IV only.
+    # B/C cross-group adjustments require official-rule verification.
+    if a in DIVISION_ORDER and b in DIVISION_ORDER:
+        return 2 if DIVISION_ORDER[b] > DIVISION_ORDER[a] else 0
     return 0
 
 
+def rounded(value):
+    return Decimal(str(value)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)
+
+
 def calculate_rankings():
-
     teams = load_teams()
-    games = load_games()
+    games, unmatched, out_of_state, duplicates = load_games(teams)
+    wins, losses = defaultdict(int), defaultdict(int)
+    for a, b, sa, sb in games:
+        winner, loser = (a, b) if sa > sb else (b, a)
+        wins[winner] += 1
+        losses[loser] += 1
 
-    wins, losses = calculate_records(games)
+    def win_pct(name):
+        total = wins[name] + losses[name]
+        return wins[name] / total if total else 0.0
 
-    power_points = defaultdict(float)
-    games_played = defaultdict(int)
-
-    for game in games:
-
-        team = game["team"]
-        opponent = game["opponent"]
-
-        if team not in teams:
-            continue
-
-        if opponent not in teams:
-            continue
-
-        team_score = int(game["team_score"])
-        opponent_score = int(game["opponent_score"])
-
-        opponent_wp = winning_percentage(
-            opponent,
-            wins,
-            losses
-        )
-
-        if team_score > opponent_score:
-
-            points = (
-                25
-                + (opponent_wp * 30)
-                + classification_bonus(team, opponent, teams)
-            )
-
-        else:
-
-            points = opponent_wp * 30
-
-        power_points[team] += points
-        games_played[team] += 1
+    points = defaultdict(float)
+    played = defaultdict(int)
+    for a, b, sa, sb in games:
+        for team, opponent, won in ((a, b, sa > sb), (b, a, sb > sa)):
+            value = 30 * win_pct(opponent)
+            if won:
+                value += 25
+            value += classification_bonus(team, opponent, teams)
+            points[team] += value
+            played[team] += 1
 
     rankings = []
-
-    for team in power_points:
-
-        gp = games_played[team]
-
-        if gp == 0:
-            continue
-
-        rating = round(
-            power_points[team] / gp,
-            2
-        )
-
+    for name in played:
+        entry = teams[normalized(name)]
         rankings.append({
-            "team": team,
-            "games_played": gp,
-            "power_points": round(
-                power_points[team],
-                2
-            ),
-            "rating": rating
+            'team': name, 'division': entry['division'], 'type': entry['type'],
+            'wins': wins[name], 'losses': losses[name],
+            'games_played': played[name], 'power_points': rounded(points[name]),
+            'rating': rounded(points[name] / played[name]),
         })
+    # Rank separately by Division and Select/Non-Select; B and C have N/A type.
+    groups = defaultdict(list)
+    for row in rankings:
+        groups[(row['division'], row['type'])].append(row)
+    output = []
+    for group in sorted(groups):
+        members = sorted(groups[group], key=lambda r: (-r['rating'], r['team']))
+        for rank, row in enumerate(members, 1):
+            output.append({'rank': rank, **row})
 
-    rankings.sort(
-        key=lambda x: x["rating"],
-        reverse=True
-    )
-
-    with open(
-        OUTPUT_FILE,
-        "w",
-        newline="",
-        encoding="utf-8"
-    ) as f:
-
-        writer = csv.DictWriter(
-            f,
-            fieldnames=[
-                "rank",
-                "team",
-                "games_played",
-                "power_points",
-                "rating"
-            ]
-        )
-
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    fields = ['rank', 'team', 'division', 'type', 'wins', 'losses',
+              'games_played', 'power_points', 'rating']
+    with OUTPUT_FILE.open('w', newline='', encoding='utf-8') as file:
+        writer = csv.DictWriter(file, fieldnames=fields)
         writer.writeheader()
-
-        for rank, row in enumerate(rankings, start=1):
-
-            writer.writerow({
-                "rank": rank,
-                "team": row["team"],
-                "games_played": row["games_played"],
-                "power_points": row["power_points"],
-                "rating": row["rating"]
-            })
-
-    print(f"Created {OUTPUT_FILE}")
-    print(f"Ranked {len(rankings)} teams")
+        writer.writerows(output)
+    with UNMATCHED_FILE.open('w', newline='', encoding='utf-8') as file:
+        writer = csv.writer(file)
+        writer.writerow(['school_name', 'appearances_in_excluded_games'])
+        writer.writerows(sorted(unmatched.items(), key=lambda x: (-x[1], x[0])))
+    print(f'Loaded {len(teams)} master schools; counted {len(games)} unique eligible games.')
+    print(f'Skipped {out_of_state} explicitly labeled out-of-state rows and {duplicates} duplicates.')
+    print(f'Ranked {len(output)} schools; {len(unmatched)} unmatched names logged to {UNMATCHED_FILE}.')
+    print('NOTE: Division bonus +2 and B/C cross-class bonus need verification against LHSAA rules.')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     calculate_rankings()
